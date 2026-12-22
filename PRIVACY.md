@@ -1,6 +1,6 @@
 # FrameNova privacy policy
 
-Last updated: 8 November 2026
+Last updated: 22 December 2026
 
 This policy covers FrameNova for Android and iOS, including the Google Play, App Store and GitHub Android releases.
 
@@ -11,7 +11,7 @@ FrameNova is a multi-track video editor. Your projects and media are processed o
 FrameNova reads the photos, videos and audio you choose to show, edit and export them. Projects, imported copies and temporary working files stay on your device. Exports and batch results are saved only to the places you choose.
 
 - **Android:** media-library browsing requests the permissions needed for your Android version. Where supported, you can grant access to selected photos and videos rather than your whole library. Files selected through a system picker, such as audio and subtitle files, are accessed through that picker. Saving to a folder uses the system folder picker.
-- **iOS:** browsing photos and videos requests access to your Photos library, which you can limit to selected items. Saving exports and batch results to Photos requests add-only access. Audio and other files are selected through the system file picker.
+- **iOS:** browsing photos and videos requests access to your Photos library, which you can limit to selected items. Saving exports and batch results to Photos requests add-only access. Audio and other files are selected through the system file picker. A file chosen there, or dropped from Finder on the Mac, is read where it is: the app keeps a bookmark that lets it open the file again, reads it only, and never changes or deletes it. Photos library items are copied into the app.
 - **Microphone:** used only while you record a voiceover. The recording is saved in your project.
 - **Notifications (Android):** show progress and completion of exports and batch tasks. Denying the permission does not stop the work.
 
@@ -20,7 +20,9 @@ You can manage permissions in your device's settings. If you select media from a
 ## Network and updates
 
 - **Fonts:** Traditional Chinese and some other fonts download once, only when you ask for them, from a public font repository on GitHub, and are then kept on your device. GitHub receives ordinary connection information, including your IP address and the font file requested, and handles it under its own privacy policy.
-- **Google Play Android version:** Google Play handles updates. Besides the fonts above, the app contacts only the referral service below.
+- **Auto subtitles:** the speech-recognition model downloads once, only when you ask for it, from Hugging Face (or, if that cannot be reached, from a mirror of it), and is then kept on your device until you delete it. Lyrics are detected on your device: your audio is never uploaded. The model host receives ordinary connection information, including your IP address and the model file requested, and handles it under its own privacy policy.
+- **Templates:** when you open the template gallery, the app loads the list of templates and their posters from the developer's website. A template's preview video downloads when it plays in the gallery, and its sample video, music and pictures when you create a project from it. The list is kept in the app's files so the gallery also opens offline; the media is kept in the app's cache, which your device may clear, and a project keeps its own copy. These requests contain none of your media or app settings. The website is served through Cloudflare, which, like the developer's server, receives ordinary connection information, including your IP address and the file requested.
+- **Google Play Android version:** Google Play handles updates. Besides the fonts, speech-recognition models and templates above, the app contacts only the referral service below.
 - **App Store iOS version:** Apple handles App Store and TestFlight distribution. The app asks Apple's public App Store lookup service whether a newer version exists, sending the app's bundle ID and no media or settings. It also contacts the referral service below.
 - **GitHub Android version:** connects to GitHub to check for updates and download an update when you choose. These requests contain none of your media or app settings. GitHub receives ordinary connection information, including your IP address, and handles it under its own privacy policy. The app also contacts the referral service below.
 

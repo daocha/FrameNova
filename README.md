@@ -67,8 +67,8 @@ install. The Google Play and App Store versions update through their stores.
 
 Your projects and media are processed on your device and are not sent to the developer. FrameNova has no account,
 analytics, advertising or tracking, and does not sell personal data. The app goes online only for the purposes in
-the privacy policy: fonts you ask for, update checks, and a referral service that receives a hashed device
-identifier. Read the full [privacy policy](PRIVACY.md).
+the privacy policy: fonts and speech-recognition models you ask for, templates, update checks, and a referral
+service that receives a hashed device identifier. Read the full [privacy policy](PRIVACY.md).
 
 ## Report a problem
 
